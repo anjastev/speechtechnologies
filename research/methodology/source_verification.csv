@@ -1,0 +1,43 @@
+﻿id,title,candidate_url,status,evidence,verified_url
+P01,The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS),https://doi.org/10.1371/journal.pone.0196391,RETAINED_SCOPE_LIMITED,Publisher article,https://doi.org/10.1371/journal.pone.0196391
+P02,CREMA-D: Crowd-sourced Emotional Multimodal Actors Dataset,https://doi.org/10.1109/TAFFC.2014.2336244,RETAINED_SCOPE_LIMITED,Official dataset documentation,https://cheyneycomputerscience.github.io/CREMA-D/
+P03,Toronto emotional speech set (TESS),https://doi.org/10.5683/SP2/E8H2MF,RETAINED_SCOPE_LIMITED,Official dataset record,https://doi.org/10.5683/SP2/E8H2MF
+P04,IEMOCAP: Interactive emotional dyadic motion capture database,https://doi.org/10.1007/s10579-008-9076-6,RETAINED_SCOPE_LIMITED,Publisher abstract,https://doi.org/10.1007/s10579-008-9076-6
+P05,wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations,https://arxiv.org/abs/2006.11477,RETAINED_SCOPE_LIMITED,Author preprint abstract,https://arxiv.org/abs/2006.11477
+P06,WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing,https://arxiv.org/abs/2110.13900,RETAINED_SCOPE_LIMITED,Author preprint abstract,https://arxiv.org/abs/2110.13900
+P07,The Geneva Minimalistic Acoustic Parameter Set (GeMAPS) for Voice Research and Affective Computing,https://doi.org/10.1109/TAFFC.2015.2457417,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P08,SUPERB: Speech processing Universal PERformance Benchmark,https://arxiv.org/abs/2105.01051,RETAINED_SCOPE_LIMITED,Author preprint abstract,https://arxiv.org/abs/2105.01051
+P09,Integrating Multimodal Affective Signals for Stress Detection from Audio-Visual Data,https://doi.org/10.1145/3678957.3685717,RETAINED_SCOPE_LIMITED,Official project abstract,https://github.com/ScazLab/MAS_dataset
+P10,Exploring individual differences of public speaking anxiety in real-life and virtual presentations,https://doi.org/10.1109/TAFFC.2020.3048299,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P11,BESST Dataset: A Multimodal Resource for Speech-based Stress Detection and Analysis,https://doi.org/10.21437/Interspeech.2024-42,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P12,Speech production under stress for machine learning: multimodal dataset of 79 cases and 8 signals,https://doi.org/10.1038/s41597-024-03991-w,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P13,Cross-corpus SER study (exact title to verify),https://www.isca-archive.org/interspeech_2022/parry22_interspeech.pdf,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P14,Cross-Dataset Generalization for Speech Emotion Recognition,https://www.microsoft.com/en-us/research/wp-content/uploads/2025/11/Cross-Dataset-Generalization-for-Speech-Emotion-Recognition_2025_D_Emmanouilidou.pdf,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P15,Multitask Learning,https://doi.org/10.1023/A:1007379606734,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P16,Multi-Task Learning Using Uncertainty to Weigh Losses for Scene Geometry and Semantics,https://arxiv.org/abs/1705.07115,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P17,Cross-Corpus Acoustic Emotion Recognition: Variances and Strategies,https://doi.org/10.1109/TAFFC.2010.8,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P18,HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units,https://arxiv.org/abs/2106.07447,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P19,The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,https://doi.org/10.1136/bmj.n71,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P20,A circumplex model of affect,https://doi.org/10.1037/h0077714,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P21,Utterance Level Feature Aggregation with Deep Metric Learning for Speech Emotion Recognition,https://www.mdpi.com/1424-8220/21/12/4233,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P22,Speech Emotion Recognition Based on Multiple Acoustic Features and Deep Convolutional Neural Network,https://www.mdpi.com/2079-9292/12/4/839,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P23,Explainability guided feature selection for speech emotion recognition using SHAP and permutation importance,https://doi.org/10.1007/s13534-026-00592-x,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P24,Speech-Based Emotion Recognition with Self-Supervised Models Using Attentive Channel-Wise Correlations and Label Smoothing,https://doi.org/10.1109/ICASSP49357.2023.10094673,RETAINED_SCOPE_LIMITED,Paper sections 4–5 and Table 1,https://www.fit.vut.cz/research/group/speech/public/publi/2023/kakouros_icassp2023_10094673.pdf.en
+P25,Using Speaker-Specific Emotion Representations in Wav2vec 2.0-Based Modules for Speech Emotion Recognition,https://www.sciencedirect.com/org/science/article/pii/S1546221823001121,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P26,Investigating HuBERT-based Speech Emotion Recognition Generalisation Capability,https://uhra.herts.ac.uk/id/eprint/15485/,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P27,Cross-corpus Speech Emotion Recognition Using Semi-supervised Domain Adaptation Network,https://doi.org/10.1016/j.specom.2024.103185,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P28,Rethinking Generalization in Speech Emotion Recognition: A Large-Scale Pairwise Cross-Corpus Evaluation,https://doi.org/10.1109/ACCESS.2026.3747738,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P29,Daily Stress Detection from Real-Life Speeches Using Acoustic and Semantic Information,https://doi.org/10.1080/00140139.2024.2430370,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P30,Acoustic and Prosodic Speech Features Reflect Physiological Stress but Not Isolated Negative Affect,https://doi.org/10.1038/s41598-024-55550-3,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P31,Measuring Negative Emotions and Stress Through Acoustic Correlates in Speech: A Systematic Review,https://pmc.ncbi.nlm.nih.gov/articles/PMC12289014/,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P32,A Machine Learning Approach for Resource-efficient and Subject-independent Speech Based Stress Detection,https://www.dfki.de/fileadmin/user_upload/import/15897_2024_-_StressedSpeechConferenceUpload.pdf,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P33,Detection of Time-pressure Induced Stress in Speech via Acoustic Indicators,https://cs.stanford.edu/people/ssandeep/reports/SIGDIAL-10.pdf,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P34,Modeling Gold Standard Moment-to-Moment Ratings of Perception of Stress From Audio Recordings,https://doi.org/10.1109/TAFFC.2024.3435502,RETAINED_SCOPE_LIMITED,Official dataset update and DBLP metadata,https://hubbs.engr.tamu.edu/resources/verbio-dataset/
+P35,Prediction of Stress Level from Speech – from Database to Regressor,https://doi.org/10.31577/cai_2023_5_1233,RETAINED_SCOPE_LIMITED,Publisher abstract,https://cai.type.sk/content/2023/5/prediction-of-stress-level-from-speech-from-database-to-regressor/
+P36,"Machine-learning Detection of Stress Severity Expressed on a Continuous Scale Using Acoustic, Verbal, Visual, and Physiological Data: Lessons Learned",https://pmc.ncbi.nlm.nih.gov/articles/PMC12203116/,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P37,Deconstructing Demographic Bias in Speech-based Machine Learning Models for Digital Health,https://doi.org/10.3389/fdgth.2024.1351637,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P38,Dimensional Speech Emotion Recognition from Speech Features and Word Embeddings by Using Multitask Learning,https://doi.org/10.1017/ATSIP.2020.14,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P39,"Multi-View Learning for Speech Emotion Recognition with Categorical Emotion, Categorical Sentiment, and Dimensional Scores",https://www.microsoft.com/en-us/research/uploads/prod/2023/03/ICASSP_2023_MultiView_Speech_Emotion_Tompkins.pdf,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P40,Multistage Linguistic Conditioning of Convolutional Layers for Speech Emotion Recognition,https://doi.org/10.3389/fcomp.2023.1072479,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P41,Speech Emotion and Naturalness Recognitions With Multitask and Single-Task Learnings,https://doi.org/10.1109/ACCESS.2022.3189481,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,
+P42,EmoDim: An Independent Dimensional Contrastive Learning with Pseudo-labeling for Speech Emotion Recognition,https://doi.org/10.1016/j.ins.2025.122956,EXCLUDED_FROM_ACTIVE_REVIEW_UNVERIFIED,Not rechecked,

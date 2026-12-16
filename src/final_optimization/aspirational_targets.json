@@ -1,0 +1,9 @@
+{
+  "status": "GOALS_ONLY_NOT_MEASURED",
+  "topic": "Speech emotion recognition with a focus on stress detection",
+  "emotion": {"macro_f1": {"desired": [0.73,0.75], "ideal_min": 0.80}, "accuracy": {"desired": [0.74,0.76], "ideal_min": 0.80}},
+  "TESS": {"macro_f1": {"desired": [0.40,0.45], "ideal_range": [0.55,0.65]}, "accuracy": {"desired": [0.45,0.50], "ideal_range": [0.60,0.70]}},
+  "MAS": {"macro_f1": {"desired": [0.70,0.75], "ideal_min": 0.80}, "accuracy": {"desired": [0.70,0.75], "ideal_min": 0.80}, "recall": {"desired":0.80,"ideal_range":[0.85,0.90]}, "specificity":{"desired":[0.65,0.70],"ideal_min":0.80}, "ROC_AUC":{"desired":0.75,"ideal_min":0.85}},
+  "VerBIO": {"MAE": {"desired":0.08,"ideal_range":[0.06,0.07]}, "RMSE": {"desired":0.10,"ideal_max":0.09}, "R2":{"desired":[0.40,0.50],"ideal_min":0.55}},
+  "IEMOCAP": "Repeat exploratory stress-VAD analysis with matched inference; no direct stress ground truth; no target coefficient."
+}

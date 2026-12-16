@@ -1,0 +1,8 @@
+﻿priority,experiment,reason,required_before_claim
+1,VerBIO dummy baseline and participant errors,Negative R2,Yes
+2,MAS label and source-video audit; grouped selection,CV/test ranking mismatch,Yes
+3,SER identical fold comparison,Fair acoustic vs SSL comparison,Yes
+4,External test protocol and per-class errors,Repeated TESS selection,Yes
+5,IEMOCAP class direction and clustered correlations,No stress labels,Yes
+6,SSL stress baselines,Representation comparison,Optional
+7,Multi-task model with masked labels,Unvalidated hypothesis,Optional

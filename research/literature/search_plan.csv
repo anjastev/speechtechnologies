@@ -1,0 +1,9 @@
+﻿query,database,date,hits,status
+RAVDESS CREMA-D acoustic features speaker independent SVM macro F1,To select,,,PLANNED
+Wav2Vec2 WavLM frozen embeddings speech emotion recognition speaker independent,To select,,,PLANNED
+cross corpus speech emotion recognition TESS RAVDESS CREMA-D,To select,,,PLANNED
+MAS Ghose Gitelson Scassellati unimodal vocal prosody stress detection,To select,,,PLANNED
+VerBIO continuous stress detection speech regression participant independent,To select,,,PLANNED
+IEMOCAP valence arousal dominance stress speech,To select,,,PLANNED
+speech emotion stress multi task learning,To select,,,PLANNED
+BESST speech stress acoustic features regression,To select,,,PLANNED

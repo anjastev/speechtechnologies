@@ -1,0 +1,12 @@
+﻿id,url,scope,finding
+P01,https://doi.org/10.1371/journal.pone.0196391,Publisher article,Dataset provenance; distinguish speech-only subset from full audiovisual corpus.
+P02,https://cheyneycomputerscience.github.io/CREMA-D/,Official dataset documentation,"7442 clips, 91 actors, six emotions; paper itself not accessible."
+P03,https://doi.org/10.5683/SP2/E8H2MF,Official dataset record,"2800 stimuli, two actresses, seven emotions; repository citation year 2020, original description 2010."
+P04,https://doi.org/10.1007/s10579-008-9076-6,Publisher abstract,"Ten actors, approximately 12 hours, scripted and improvised emotional dialogue; not stress validation."
+P05,https://arxiv.org/abs/2006.11477,Author preprint abstract,Self-supervised contrastive speech representation; original ASR results not SER benchmarks.
+P06,https://arxiv.org/abs/2110.13900,Author preprint abstract,Masked prediction and denoising for speech representation learning.
+P08,https://arxiv.org/abs/2105.01051,Author preprint abstract,Frozen shared encoder with lightweight task-specific heads.
+P09,https://github.com/ScazLab/MAS_dataset,Official project abstract,"353 clips, four affective signals, multimodal F1 0.85; averaging and split not verified."
+P24,https://www.fit.vut.cz/research/group/speech/public/publi/2023/kakouros_icassp2023_10094673.pdf.en,Paper sections 4–5 and Table 1,"Four IEMOCAP classes, five leave-session-out folds, frozen encoders; UA not macro F1."
+P34,https://hubbs.engr.tamu.edu/resources/verbio-dataset/,Official dataset update and DBLP metadata,Four observer ratings and aggregated continuous labels; paper benchmark unavailable.
+P35,https://cai.type.sk/content/2023/5/prediction-of-stress-level-from-speech-from-database-to-regressor/,Publisher abstract,"Acted Slovak StressDat, perceived stress 0–100; best reported R² 0.72 and CCC 0.83; configuration not verified."

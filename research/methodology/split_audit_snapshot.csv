@@ -1,0 +1,13 @@
+﻿file,samples,unique_source_video,unique_participant,unique_session
+data/processed/COMBINED/multitask/mas_test.csv,127,25.0,,
+data/processed/COMBINED/multitask/mas_train.csv,439,107.0,,
+data/processed/COMBINED/multitask/verbio_test.csv,6557,,20.0,
+data/processed/COMBINED/multitask/verbio_train.csv,9010,,32.0,
+data/processed/MAS/mas_test_group_split.csv,127,25.0,0.0,0.0
+data/processed/MAS/mas_train_group_split.csv,439,107.0,0.0,0.0
+data/processed/MAS/splits/test.csv,70,27.0,,
+data/processed/MAS/splits/train.csv,306,105.0,,
+data/processed/RAVDESS/repeated_splits_results.csv,20,,,
+data/processed/RAVDESS/repeated_splits_summary.csv,2,,,
+data/processed/VerBIO/regression/verbio_regression_test.csv,6557,,20.0,10.0
+data/processed/VerBIO/regression/verbio_regression_train.csv,9010,,32.0,10.0

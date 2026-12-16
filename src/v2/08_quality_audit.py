@@ -1,0 +1,2 @@
+from advanced import *
+p=Progress(3,'Quality audit'); x,m=emo(); assert np.isfinite(x).all(); assert not m.duplicated(['dataset','filename']).any() if 'filename' in m else True; p.update(1); a,b,c=stress(); assert set(a.target)=={'stress','no_stress'} or len(set(a.target))==2; p.update(2); a,b,c=regression(); assert np.isfinite(a[c]).all().all(); p.update(3); print('Basic checks passed; not a complete leakage audit.')

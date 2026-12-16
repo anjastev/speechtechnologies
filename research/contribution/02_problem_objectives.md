@@ -1,0 +1,2 @@
+# Problem and objectives
+Speech-based affective inference is sensitive to representation, corpus and annotation protocol. This study examines emotion classification, binary observer-rated stress classification and continuous perceived-stress estimation as distinct tasks. Objectives: compare saved acoustic and frozen SSL results; examine pooling and external evaluation; characterize audio-only stress performance; explore associations with emotional dimensions without treating predictions as ground truth.

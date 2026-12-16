@@ -1,0 +1,8 @@
+id,claim,evidence,boundary
+C01,SER representation comparison,Phase 6 01_acoustic_vs_pretrained.md; 02_embedding_comparison.md,Descriptive; unmatched folds
+C02,Pooling,Phase 6 03_pooling.md; Phase 5 report,No significance
+C03,External evaluation,Phase 6 04_cross_dataset.md,Not untouched; model identity unconfirmed
+C04,Binary stress trade-off,Phase 6 05_mas_stability.md; 06_mas_errors.md,Retrospective test ranking; reconstructed counts
+C05,Continuous stress limitations,Phase 6 07_verbio.md; verbio_baseline.csv,Analytical baseline; negative R2
+C06,Exploratory VAD associations,Phase 6 08_iemocap.md,No stress labels
+C07,Multitask benefit,None,Unsupported; future work

@@ -1,0 +1,37 @@
+﻿id,dataset,configuration,metric,value,source_location,status,comparability
+P21,RAVDESS,Baseline,Accuracy,0.6794,Table 2; Table 3 reportedly .8335,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P21,RAVDESS,SE-ResNet,Accuracy,0.7481,Table 2; Table 3 reportedly .8335,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P21,RAVDESS,GhostVLAD,Accuracy,0.7978,Table 2; Table 3 reportedly .8335,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P21,RAVDESS,Proposed,Accuracy,0.8355,Table 2; Table 3 reportedly .8335,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P21,CREMA-D,Baseline,Accuracy,0.5338,Table 2,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P21,CREMA-D,SE-ResNet,Accuracy,0.5947,Table 2,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P21,CREMA-D,GhostVLAD,Accuracy,0.6125,Table 2,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P21,CREMA-D,Proposed,Accuracy,0.6492,Table 2,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P22,RAVDESS,Raw,Accuracy,0.9052,Table 5,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P22,RAVDESS,MFCC,Accuracy,0.9203,Table 5,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P22,RAVDESS,Multiple,Accuracy,0.9418,Table 5,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,HuBERT Mean,UA,0.6573,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,HuBERT Mean+Std,UA,0.6915,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,HuBERT Correlation,UA,0.6982,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,HuBERT Attentive,UA,0.7386,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,Wav2Vec2 Mean,UA,0.6686,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,Wav2Vec2 Mean+Std,UA,0.6992,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,Wav2Vec2 Correlation,UA,0.6844,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,Wav2Vec2 Attentive,UA,0.7001,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,WavLM Mean,UA,0.6944,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,WavLM Mean+Std,UA,0.7256,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,WavLM Correlation,UA,0.7234,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P24,IEMOCAP,WavLM Attentive,UA,0.756,Table 1,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P09,MAS,Multimodal,F1 unspecified,0.85,Paper/README; exact table pending,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P29,Real-life speech,Acoustic,Accuracy,0.7425,Abstract,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P29,Real-life speech,Acoustic+Semantic,Accuracy,0.812,Abstract,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P29,Real-life speech,Acoustic,F1 unspecified,0.8373,Abstract,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P29,Real-life speech,Acoustic+Semantic,F1 unspecified,0.8746,Abstract,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P35,StressDat,GB X-vector,R2,0.72,Table 4,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P35,StressDat,SVR X-vector,R2,0.71,Table 4,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P35,StressDat,SVR GeMAPS,R2,0.7,Table 4,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P35,StressDat,RF GeMAPS,R2,0.66,Table 4,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P35,StressDat,RF X-vector,R2,0.64,Table 4,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P35,StressDat,SVR TRILL,R2,0.64,Table 4,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P35,StressDat,MLP X-vector,R2,0.55,Table 4,CHAT_TRANSCRIPTION_UNVERIFIED,Not established
+P36,Multimodal,Best reported,r squared unspecified,0.154,Exact definition pending,CHAT_TRANSCRIPTION_UNVERIFIED,Not established

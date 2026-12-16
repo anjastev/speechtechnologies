@@ -1,0 +1,11 @@
+﻿file_a,file_b,identifier,unique_a,unique_b,overlap_count,status
+data\processed\COMBINED\multitask\mas_test.csv,data\processed\COMBINED\multitask\mas_train.csv,filename,83,283,0,NO_OVERLAP_FOUND
+data\processed\COMBINED\multitask\mas_test.csv,data\processed\COMBINED\multitask\mas_train.csv,source_video,25,107,0,NO_OVERLAP_FOUND
+data\processed\COMBINED\multitask\verbio_test.csv,data\processed\COMBINED\multitask\verbio_train.csv,filename,0,0,0,INSUFFICIENT_IDENTIFIERS
+data\processed\COMBINED\multitask\verbio_test.csv,data\processed\COMBINED\multitask\verbio_train.csv,participant,20,32,0,NO_OVERLAP_FOUND
+data\processed\MAS\mas_test_group_split.csv,data\processed\MAS\mas_train_group_split.csv,filename,83,283,0,NO_OVERLAP_FOUND
+data\processed\MAS\mas_test_group_split.csv,data\processed\MAS\mas_train_group_split.csv,participant,0,0,0,INSUFFICIENT_IDENTIFIERS
+data\processed\MAS\mas_test_group_split.csv,data\processed\MAS\mas_train_group_split.csv,source_video,25,107,0,NO_OVERLAP_FOUND
+data\processed\MAS\splits\test.csv,data\processed\MAS\splits\train.csv,filename,70,306,0,NO_OVERLAP_FOUND
+data\processed\MAS\splits\test.csv,data\processed\MAS\splits\train.csv,source_video,27,105,0,NO_OVERLAP_FOUND
+data\processed\VerBIO\regression\verbio_regression_test.csv,data\processed\VerBIO\regression\verbio_regression_train.csv,participant,20,32,0,NO_OVERLAP_FOUND

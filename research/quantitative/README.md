@@ -1,0 +1,1 @@
+Tables retain source paths and raw metric units. Figures show project-only metrics, not mixed external rankings. No models were trained. Internal contrasts are descriptive. See ../phase5_quantitative_comparison.md.
